@@ -1,0 +1,123 @@
+:root { --cor-primaria: #2F6EB5; --cor-fundo: #F5F5F5; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body.dark {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 30px 40px;
+    background: linear-gradient(to right, #2ecc71, #7dff7d);
+
+    #avatar {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        border: 3px solid #fff;
+        object-fit: cover;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+        gap: 15px;
+
+        a {
+            text-decoration: none;
+            font-weight: bold;
+            color: black;
+        }
+
+        a:hover {
+            color:red;
+        }
+    }
+}
+
+#conteudo-principal{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 30px;
+    justify-content: left;
+    flex-wrap: wrap;
+
+    .card {
+        background: #fcecb8;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        padding: 20px;
+        width: 250px;
+        transition: 0.3s;
+    }
+
+    .card.ativo {
+        border: 2px solid #2F6EB5;
+        transform: scale(1.08);
+    }
+
+    .card:hover {
+        transform:scale(1.05)
+    }
+
+    .nivel {
+        display:inline-block;
+        padding: 2px;
+        border-radius: 3px;
+        font-size: small;
+        background: paleturquoise;
+    }
+}
+
+#contato {
+    max-width: 500px;
+    margin: auto;
+    padding: 10px;
+
+    label, 
+    textarea, 
+    select{
+        width: 100%;
+        padding: 5px;
+        border: 20px;
+        border-radius: 3px;
+    }
+
+    input:focus,
+    textarea:focus,
+    select:focus {
+        outline: none;               
+        border-color: #0077ff;       
+        box-shadow: 0 0 5px rgba(0, 119, 255, 0.3);
+    }
+
+    input:valid {
+    border-color: green;
+    }
+
+    input:invalid {
+        border-color: red;
+    }
+
+    button[type="submit"] {
+        background: var(--cor-primaria); 
+        color: white;                   
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;                
+        transition: 0.3s;
+    }
+
+     button[type="submit"]:hover {
+        background: paleturquoise;
+        color: black;
+     }
+}
+

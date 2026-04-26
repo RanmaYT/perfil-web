@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil Web</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Seção 1 — Cabeçalho -->
+    <header class="cabecalho">
+        <img id="avatar" src="download.jpg" alt="Descrição da imagem">
+        <h1> Guilherme Venancio</h1>
+        <p class="profissao"> Bancário / Economista </p>
+
+        <nav>
+            <ul>
+                <li><a href="#">Nav 1</a> </li>
+                <li><a href="#">Nav 2</a> </li>
+                <li><a href="#">Nav 3</a> </li>
+            </ul>
+        </nav>
+
+        <button id="tema-toggle"> 🌙 </button>
+    </header>
+
+    <!-- Seção 2 — Contéudo Principal -->
+    <main id="conteudo-principal">
+        <h2>Minhas habilidades</h2>
+        <article class="card">
+            <h3> Nome Habilidade 1</h3>
+            <p> Descrição Habilidade</p>
+            <span class="nivel"> Básico </span>
+        </article>
+
+        <article class="card">
+            <h3> Nome Habilidade 2</h3>
+            <p> Descrição Habilidade</p>
+            <span class="nivel"> Intermediário </span>
+        </article>
+        
+        <article class="card">
+            <h3> Nome Habilidade 3</h3>
+            <p> Descrição Habilidade</p>
+            <span class="nivel"> Avançado </span>
+        </article>
+    </main>
+
+    <!-- Seção 3 - Contato -->
+    <section id="contato">
+        <h2> Contato </h2>
+        
+        <form>
+            <div>
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" required>
+            </div>
+
+            <div>
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div>
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" rows="4" maxlength="300"></textarea>
+            </div>
+
+            <div>
+                <label for="assunto">Assunto:</label>
+                <select id="assunto" name="assunto">
+                    <option value="colaboracao">Colaboração</option>
+                    <option value="duvida">Dúvida</option>
+                    <option value="outro">Outro</option>
+                </select>
+            </div>
+
+            <button type="submit">Enviar Mensagem</button>
+        </form>
+
+    </section>
+</body>
+</html>
